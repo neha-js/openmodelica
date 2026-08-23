@@ -1,0 +1,26 @@
+<p>C:/Users/ASUS/AppData/Local/Temp/OpenModelica/OMEdit/TwoConnectedTanksModel.TwoConnectedTanks/TwoConnectedTanks.exe -port=63731 -logFormat=xmltcp -startTime=0 -stopTime=1 -stepSize=0.002 -tolerance=1e-06 -s=dassl -outputFormat=mat -variableFilter=.* -r=C:/Users/ASUS/AppData/Local/Temp/OpenModelica/OMEdit/TwoConnectedTanksModel.TwoConnectedTanks/TwoConnectedTanks_res.mat -w -lv=LOG_STDOUT,LOG_ASSERT,LOG_STATS -inputPath=C:/Users/ASUS/AppData/Local/Temp/OpenModelica/OMEdit/TwoConnectedTanksModel.TwoConnectedTanks -outputPath=C:/Users/ASUS/AppData/Local/Temp/OpenModelica/OMEdit/TwoConnectedTanksModel.TwoConnectedTanks</p>
+LOG_SUCCESS		| info	 | <p>The initialization finished successfully without homotopy method.</p>
+LOG_STATS		| info	 | <p>### STATISTICS ###</p>
+|		| |	 | | <p>timer</p>
+|		| |	 | | | <p>   0.0007974s          reading init.xml</p>
+|		| |	 | | | <p>   0.0007903s          reading info.xml</p>
+|		| |	 | | | <p>   0.0005475s [  3.4%] pre-initialization</p>
+|		| |	 | | | <p>   0.0017904s [ 11.0%] initialization</p>
+|		| |	 | | | <p>    1.13e-05s [  0.1%] steps</p>
+|		| |	 | | | <p>   0.0030238s [ 18.5%] solver (excl. callbacks)</p>
+|		| |	 | | | <p>   0.0009627s [  5.9%] creating output-file</p>
+|		| |	 | | | <p>   0.0006303s [  3.9%] event-handling</p>
+|		| |	 | | | <p>   0.0003943s [  2.4%] overhead</p>
+|		| |	 | | | <p>   0.0089529s [ 54.9%] simulation</p>
+|		| |	 | | | <p>   0.0163132s [100.0%] total</p>
+|		| |	 | | <p>events</p>
+|		| |	 | | | <p>    0 state events</p>
+|		| |	 | | | <p>    0 time events</p>
+|		| |	 | | <p>solver: dassl</p>
+|		| |	 | | | <p>   22 steps taken</p>
+|		| |	 | | | <p>   22 calls of functionODE</p>
+|		| |	 | | | <p>   21 evaluations of jacobian</p>
+|		| |	 | | | <p>    0 error test failures</p>
+|		| |	 | | | <p>    0 convergence test failures</p>
+|		| |	 | | | <p>9.8e-06s time of jacobian evaluation</p>
+LOG_SUCCESS		| info	 | <p>The simulation finished successfully.</p>
